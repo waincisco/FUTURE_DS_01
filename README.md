@@ -1,85 +1,119 @@
 # FUTURE_DS_01 – Business Sales Performance Analytics
 
-## 📌 Project Overview
+## Executive Summary
 
-This project analyzes retail sales data to uncover revenue trends, category performance, regional profitability, and pricing impact. The objective is to generate actionable business insights using Python.
+This project presents an end-to-end sales performance analysis using transactional retail data. The objective is to evaluate revenue growth, profitability drivers, regional efficiency, and pricing impact to generate actionable business recommendations.
 
-This analysis simulates real-world business consulting where data-driven recommendations support strategic decision-making.
-
----
-
-## 🎯 Business Questions Answered
-
-- How has revenue evolved over time?
-- Which product categories generate the highest sales and profit?
-- Which regions are most profitable?
-- How do discounts impact profitability?
-- Which products contribute most to revenue?
+The analysis confirms sustained multi-year growth, strong category-level performance in Technology, regional profitability variation, and a measurable negative relationship between discounting and profit.
 
 ---
 
-## 🛠 Tools Used
+## KPI Snapshot
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
+| Metric | Value |
+|--------|-------|
+| Total Sales | $2,297,201 |
+| Total Profit | $286,397 |
+| Overall Profit Margin | 12.47% |
+| Total Unique Orders | 5,009 |
 
----
-
-## 📊 Key Insights
-
-- Sales show consistent growth over time.
-- Technology is the highest revenue-generating category with strong profit margins.
-- The West region delivers the highest profitability.
-- The Central region shows significantly lower profit margins, influenced by higher average discount rates.
-- High discount levels negatively correlate with profit.
+The company demonstrates healthy growth with moderate profitability, indicating operational stability with opportunities for margin optimisation.
 
 ---
 
-## 📈 Visual Highlights
+# 1️⃣ Revenue Performance
 
-### Monthly Sales Trend
+## Yearly Sales & Profit
+
+![Yearly Sales and Profit](visuals/yearly_sales_profit.png)
+
+Sales and profit increase consistently year-over-year, confirming structural business expansion rather than short-term volatility. Profit growth closely follows revenue growth, suggesting expansion has not been driven by excessive discounting at the aggregate level.
+
+---
+
+## Monthly Sales Trend
+
 ![Monthly Sales](visuals/monthly_sales_trend.png)
 
-### Yearly Sales Profit
-![Yearly Sales Profit](visuals/yearly_sales_profit.png)
+Monthly revenue follows an upward trajectory with seasonal variation. This pattern suggests recurring demand cycles that could be strategically leveraged through targeted marketing campaigns.
 
-### Category Sales vs Profit
+---
+
+# 2️⃣ Category-Level Drivers
+
+## Category Sales vs Profit
+
 ![Category Performance](visuals/category_sales_profit.png)
 
-### Revenue Share by Category
+Technology leads both revenue and profitability, establishing it as the company’s primary profit engine. Furniture and Office Supplies contribute significant revenue but at comparatively lower margin efficiency.
+
+---
+
+## Revenue Contribution by Category
+
 ![Revenue Share](visuals/revenue_share_category.png)
 
-### Regional Profit Margin
+Technology contributes the largest share of total revenue, reinforcing its strategic importance in the company’s growth model.
+
+---
+
+# 3️⃣ Regional Performance
+
+## Profit Margin by Region
+
 ![Regional Margin](visuals/region_margin.png)
 
-### Discount vs Profit Relationship
+The West region demonstrates the strongest profitability performance, while the Central region shows margin compression relative to peers.
+
+This indicates potential pricing discipline differences or discount management inefficiencies across regions.
+
+---
+
+# 4️⃣ Discount Impact Analysis
+
+## Discount vs Profit Relationship
+
 ![Discount Impact](visuals/discount_vs_profit.png)
 
-### Top 10 Products by Sales
+The observed negative relationship between discount levels and profit confirms that aggressive discounting reduces margin performance. The Central region’s higher average discount (~24%) aligns with its weaker profitability metrics.
+
+---
+
+# 5️⃣ Product-Level Insights
+
+## Top 10 Products by Sales
+
 ![Top Products Sales](visuals/top10_products_sales.png)
 
-### Top 10 Products by Profit
+High-performing products drive a substantial share of total revenue and represent key strategic growth levers.
+
+---
+
+## Top 10 Products by Profit
+
 ![Top Products Profit](visuals/top10_products_profit.png)
 
----
-
-## 💡 Strategic Recommendations
-
-1. Prioritize investment in Technology products to sustain growth.
-2. Reevaluate discount strategies in the Central region to improve margins.
-3. Optimize pricing policies for high-volume but low-margin products.
-4. Focus expansion strategies on high-performing regions such as the West.
+Strong overlap between top-selling and top-profitable products indicates revenue quality remains stable and growth is not driven by loss-making items.
 
 ---
 
-## 📂 Repository Structure
+# Strategic Recommendations
+
+1. Prioritize investment in Technology products to sustain high-margin growth.
+2. Implement tighter discount governance in the Central region.
+3. Replicate operational practices from high-performing regions.
+4. Monitor product-level margin efficiency to preserve revenue quality.
+5. Leverage seasonality insights to optimise promotional timing.
+
+---
+
+## Repository Structure
 
 ```
 FUTURE_DS_01/
 │
 ├── FUTURE_DS_01.ipynb
+├── Sample - Superstore.csv
 ├── visuals/
 ├── README.md
 └── requirements.txt
@@ -87,8 +121,9 @@ FUTURE_DS_01/
 
 ---
 
-## 👤 Author
+## Author
 
 Francis Wainaina  
 Data Science & Analytics Track – Task 1
+
 
