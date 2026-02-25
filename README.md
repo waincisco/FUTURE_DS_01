@@ -12,8 +12,8 @@ The analysis confirms sustained multi-year growth, strong category-level perform
 
 | Metric | Value |
 |--------|-------|
-| Total Sales | $2,297,201 |
-| Total Profit | $286,397 |
+| Total Sales | $2,296,919 |
+| Total Profit | $286,409 |
 | Overall Profit Margin | 12.47% |
 | Total Unique Orders | 5,009 |
 
@@ -125,5 +125,6 @@ FUTURE_DS_01/
 
 Francis Wainaina  
 Data Science & Analytics Track – Task 1
+
 
 
